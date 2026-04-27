@@ -1,0 +1,13 @@
+node_modules
+.env
+
+# logs & local noise
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# editor / tooling (optional; drop .cursor/ if you want to commit Cursor project config)
+.cursor/
+.claude/
+.gemini/

@@ -1,0 +1,55 @@
+{
+  "name": "swagger-api-mcp",
+  "version": "1.0.0",
+  "description": "MCP stdio server that loads an OpenAPI/Swagger JSON spec and exposes operations as tools for Cursor, Claude, and other MCP hosts.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "bin": {
+    "swagger-api-mcp": "./server.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "openapi",
+    "openapi-3",
+    "swagger",
+    "swagger-client",
+    "api",
+    "rest",
+    "stdio",
+    "cursor",
+    "claude",
+    "claude-desktop",
+    "anthropic",
+    "vscode",
+    "ai-assistant",
+    "llm",
+    "tools",
+    "codegen"
+  ],
+  "author": "Nikita Bhangadiya",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "server.js",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    ".env.sample"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Nikita747/swagger-api-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "dotenv": "^17.3.1",
+    "swagger-client": "^3.36.2",
+    "zod": "^4.3.6"
+  }
+}
